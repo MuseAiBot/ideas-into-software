@@ -167,3 +167,9 @@ For support: [support@fedpromptly.com](mailto:support@fedpromptly.com)
 ---
 
 **FedPromptly** · Built in public. Designed for the next small step.
+
+
+## Screenshots
+
+![favicon.png](favicon.png)
+![favicon.svg](favicon.svg)
