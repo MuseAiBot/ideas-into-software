@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=ideas-into-software&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="ideas-into-software banner" />
 # ideas-into-software
 ![FedPromptly hero banner](assets/hero.svg)
 
@@ -10,6 +9,14 @@
 </div>
 
 ---
+## Diagrams
+
+![FedPromptly does four jobs well](images/four-jobs.png)
+
+![Repository map](images/site-map.png)
+
+![Support paths and running it locally](images/support-and-run.png)
+
 
 # FedPromptly
 
