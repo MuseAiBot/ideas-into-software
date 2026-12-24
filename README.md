@@ -1,6 +1,6 @@
 <div align="center">
 # ideas-into-software
-![FedPromptly hero banner](assets/hero.svg)
+
 
 > FedPromptly: turn ideas into software — a static-first builder ecosystem for learning, making, testing, sharing work.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
